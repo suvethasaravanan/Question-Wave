@@ -1,34 +1,51 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Main Website -->
   <url>
-    <loc>https://www.questionwave.example/index.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://fffstanza.github.io/seo-assessment-websites/23-online-survey-platform/</loc>
   </url>
+
   <url>
-    <loc>https://www.questionwave.example/about.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://fffstanza.github.io/seo-assessment-websites/23-online-survey-platform/about.html</loc>
   </url>
+
   <url>
-    <loc>https://www.questionwave.example/Features_And_Services.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://fffstanza.github.io/seo-assessment-websites/23-online-survey-platform/Features_And_Services.html</loc>
   </url>
+
   <url>
-    <loc>https://www.questionwave.example/solutions.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://fffstanza.github.io/seo-assessment-websites/23-online-survey-platform/solutions.html</loc>
   </url>
+
   <url>
-    <loc>https://www.questionwave.example/pricing.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://fffstanza.github.io/seo-assessment-websites/23-online-survey-platform/pricing.html</loc>
   </url>
+
   <url>
-    <loc>https://www.questionwave.example/contact.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://fffstanza.github.io/seo-assessment-websites/23-online-survey-platform/contact.html</loc>
   </url>
+
   <url>
-    <loc>https://www.questionwave.example/blog.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://fffstanza.github.io/seo-assessment-websites/23-online-survey-platform/blog.html</loc>
   </url>
+
   <url>
-    <loc>https://www.questionwave.example/careers.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://fffstanza.github.io/seo-assessment-websites/23-online-survey-platform/careers.html</loc>
   </url>
+
+  <!-- Blog Articles -->
+  <url>
+    <loc>https://fffstanza.github.io/seo-assessment-websites/23-online-survey-platform/blog/customer-survey-design.html</loc>
+  </url>
+
+  <url>
+    <loc>https://fffstanza.github.io/seo-assessment-websites/23-online-survey-platform/blog/upgrade-customer-surveys.html</loc>
+  </url>
+
+  <url>
+    <loc>https://fffstanza.github.io/seo-assessment-websites/23-online-survey-platform/blog/questionwave-customer-research.html</loc>
+  </url>
+
+</urlset>
