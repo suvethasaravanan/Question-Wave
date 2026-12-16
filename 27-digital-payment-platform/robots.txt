@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /features.html
-
-Sitemap: https://www.paypebble.example/sitemap.xml
