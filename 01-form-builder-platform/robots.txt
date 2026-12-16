@@ -1,0 +1,4 @@
+User-agent: Googelbot
+Disallow: /admin
+
+Sitemap: https://www.formforge.example/sitemap.xml
