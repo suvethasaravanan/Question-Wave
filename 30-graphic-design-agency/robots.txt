@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /assets/css/
-
-Sitemap: https://www.inkwellaxis.example/sitemap.xml
