@@ -2,9 +2,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <!-- Main Website -->
   <url>
-    <loc>https://question-wave-production-89faefae.up.railway.app</loc>
+    <loc>https://question-wave-production-89faefae.up.railway.app/</loc>
   </url>
 
   <url>
@@ -35,7 +34,6 @@
     <loc>https://question-wave-production-89faefae.up.railway.app/careers.html</loc>
   </url>
 
-  <!-- Blog Articles -->
   <url>
     <loc>https://question-wave-production-89faefae.up.railway.app/blog/customer-survey-design.html</loc>
   </url>
